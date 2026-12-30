@@ -63,3 +63,7 @@ sh scripts/shots.sh "wait:3;cloud:gcp;lens:cost;wait:2;shot:cost"   # 대본대�
 - **이름표는 눈에서 본 각도로 자리를 다툽니다**: 고른 것과 문제 있는 것이 먼저고, 한 번에 34개까지입니다.
 
 AWS, Oracle Cloud, Google Cloud, Azure 와 그 서비스 이름은 각 회사의 상표이며, 이 앱은 그 회사들과 관계가 없습니다.
+
+## 라이선스
+
+[The Unlicense](LICENSE). 누구나 어떤 목적으로든 자유롭게 쓸 수 있습니다.
